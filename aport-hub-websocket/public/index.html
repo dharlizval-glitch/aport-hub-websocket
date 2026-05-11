@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aport HUB | Chat colaborativo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page-shell">
+    <section class="login-card" id="loginCard">
+      <div class="brand-mark">AH</div>
+      <h1>Aport HUB</h1>
+      <p>Chat colaborativo en tiempo real mediante WebSocket.</p>
+
+      <label for="usernameInput">Nombre de usuario opcional</label>
+      <div class="login-row">
+        <input id="usernameInput" type="text" maxlength="24" placeholder="Ej: Andrea o deja vacío" />
+        <button id="joinButton">Entrar</button>
+      </div>
+
+      <small>Si no escribes un nombre, el sistema asignará uno temporal como Usuario_123.</small>
+    </section>
+
+    <section class="chat-app hidden" id="chatApp" aria-label="Aplicación de chat Aport HUB">
+      <aside class="sidebar">
+        <div class="sidebar-header">
+          <div>
+            <span class="eyebrow">Aport HUB</span>
+            <h2>Mensajes</h2>
+          </div>
+          <span class="online-pill" id="onlineCount">0 online</span>
+        </div>
+
+        <div class="current-user" id="currentUserBox"></div>
+
+        <h3>Usuarios conectados</h3>
+        <ul class="users-list" id="usersList"></ul>
+      </aside>
+
+      <section class="conversation">
+        <header class="chat-header">
+          <div>
+            <span class="eyebrow">Canal general</span>
+            <h1>Chat colaborativo</h1>
+          </div>
+          <div class="status" id="connectionStatus">Conectando...</div>
+        </header>
+
+        <div class="messages" id="messages"></div>
+
+        <form class="composer" id="messageForm">
+          <input id="messageInput" type="text" maxlength="500" placeholder="Escribe un mensaje..." autocomplete="off" />
+          <button type="submit">Enviar</button>
+        </form>
+      </section>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+{
+  "name": "aport-hub-websocket",
+  "version": "1.0.0",
+  "description": "Aport HUB - Chat colaborativo en tiempo real con WebSocket",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "nodemon server/index.js"
+  },
+  "keywords": [
+    "websocket",
+    "chat",
+    "nodejs",
+    "spa",
+    "sqlite"
+  ],
+  "author": "Equipo Aport HUB",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "sqlite": "^5.1.1",
+    "sqlite3": "^5.1.7",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
